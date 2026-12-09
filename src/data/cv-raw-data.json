@@ -1,7 +1,7 @@
 {
   "cvLanguage": "en",
   "meta": {
-    "pageTitle": "Lorem Musterfrau — CV"
+    "pageTitle": "Zoynab — CV"
   },
   "ariaNavbarLabel": "Main",
   "sectionTitles": {
@@ -14,17 +14,17 @@
     "generalInformation": "General Information"
   },
   "person": {
-    "firstName": "Lorem",
-    "lastName": "Musterfrau",
-    "jobTitle": "Junior Web Developer",
-    "quote": "Lorem ipsum dolor sit amet, consectetur adipiscing elit — I build simple, clear websites.",
-    "email": "lorem.musterfrau@email.com",
-    "phone": "+43 664 1234567",
-    "address": "Lorem ipsum 12, 8010 Graz"
+    "firstName": "Zoynab",
+    "lastName": "Jalil",
+    "jobTitle": "IT helpdesk",
+    "quote": "I build simple, clear websites.",
+    "email": "riazoynab18",
+    "phone": "+43 664 4001143",
+    "address": "Brucknerstrasse 96, 8010 Graz"
   },
   "photo": {
     "src": "/images/me.png",
-    "alt": "Stylized avatar of Lorem Musterfrau, a woman with curly brown hair and round black glasses"
+    "alt": "Stylized avatar of Zoynab Jalil, a woman with wavy brown hair"
   },
   "navigationElement": [
     {
