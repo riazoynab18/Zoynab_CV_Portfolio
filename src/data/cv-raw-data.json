@@ -10,14 +10,14 @@
     "keyFacts": "",
     "skills": "Technische Kompetenzen",
     "softSkills": "Persönliche Kompetenzen",
-    "languages": "Languages",
+    "languages": "Sprachen",
     "generalInformation": "Personliche Informationen"
   },
   "person": {
-    "firstName": "Zoynab",
+    "firstName": "Zoynab Binte",
     "lastName": "Jalil",
     "quote": "IT-Ausbildung mit Kenntnissen in Python, Datenbanken und Microsoft Access. Analytisch, lösungsorientiert und motiviert, mit besonderem Interesse an IT-Helpdesk, technischem Support, Netzwerkadministration, Softwareentwicklung und Fehleranalyse.",
-    "email": "riazoynab18",
+    "email": "riazoynab18@gmail.com",
     "phone": "+43 664 4001143",
     "address": "Brucknerstrasse 96, 8010 Graz"
   },
@@ -27,12 +27,7 @@
   },
   "navigationElement": [
     {
-      "label": "About",
-      "href": "#about",
-      "confetti": { "emojis": ["✨"], "emojiSize": 15, "confettiNumber": 800 }
-    },
-    {
-      "label": "Professional Experience",
+      "label": "Berufserfahrungen",
       "href": "#professional-experience",
       "confetti": {
         "confettiColors": ["#ff0a54", "#ff477e", "#ff7096", "#ff85a1", "#fbb1bd"],
@@ -41,16 +36,22 @@
       }
     },
     {
-      "label": "Education",
+      "label": "Ausbildungen",
       "href": "#education",
       "confetti": { "emojis": ["📚", "🎓"], "emojiSize": 40, "confettiNumber": 40 }
     },
     {
-      "label": "Key facts",
+      "label": "Kompetenzen",
       "href": "#key-facts",
       "confetti": { "emojis": ["💡", "⚡️", "🗝️"], "confettiNumber": 60 }
+    },
+    {
+      "label": "Lebenslauf Herunterladen",
+      "href": "#cv-download",
+      "confetti": { "emojis": ["💻", "🖥️", "🖱️"], "confettiNumber": 60 }
     }
   ],
+
   "experience": [
     {
       "role": "Rezeptionsleitung",
@@ -140,13 +141,13 @@
     { "label": "Familienstand", "value": "Verheiratet" }
   ],
   "cvDownload": {
-    "heading": "Download my CV",
-    "buttonLabel": "Open PDF",
+    "heading": "Lebenslauf Herunterladen",
+    "buttonLabel": "PDF Offnen",
     "file": "/cv-pdf/cv.pdf"
   },
   "footer": {
     "backToTop": {
-      "label": "To the top",
+      "label": "Züruck nach oben",
       "href": "#top"
     }
   }
