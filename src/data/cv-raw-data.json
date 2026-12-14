@@ -131,10 +131,10 @@
   "skills": ["HTML", "Python", "CSS", "JavaScript", "SQL", "Microsoft Access", "Microsoft Office", "Linux", "Windows"],
   "softSkills": ["Teamfähigkeit", "Kommunikation", "Problemlösung", "Anpassungsfähigkeit", "Zeitmanagement", "Kritisches Denken", "Führungskompetenz"],
   "languages": [
-    { "name": "German", "level": "B1" },
-    { "name": "English", "level": "C2" },
-    { "name": "Bengali", "level": "Native" },
-    { "name": "Hindi", "level": "B2" }  
+    { "name": "Deutsch", "level": "B1" },
+    { "name": "Englisch", "level": "C2" },
+    { "name": "Bengalisch", "level": "Muttersprache" },
+    { "name": "Hindisch", "level": "B2" }  
   ],
   "generalInformation": [
     { "label": "Geburtstagsdatum", "value": "1991-02-21" },
