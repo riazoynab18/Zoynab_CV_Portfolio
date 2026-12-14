@@ -1,23 +1,22 @@
 {
-  "cvLanguage": "en",
+  "cvLanguage": "de",
   "meta": {
     "pageTitle": "Zoynab — CV"
   },
   "ariaNavbarLabel": "Main",
   "sectionTitles": {
-    "experience": "Professional Experience",
-    "education": "Education",
-    "keyFacts": "Key facts",
-    "skills": "Skills",
-    "softSkills": "Soft Skills",
+    "experience": "B E R U F S E R F A H R U N G E N",
+    "education": "A U S B I L D U N G E N",
+    "keyFacts": "",
+    "skills": "Technische Kompetenzen",
+    "softSkills": "Persönliche Kompetenzen",
     "languages": "Languages",
-    "generalInformation": "General Information"
+    "generalInformation": "Personliche Informationen"
   },
   "person": {
     "firstName": "Zoynab",
     "lastName": "Jalil",
-    "jobTitle": "IT helpdesk",
-    "quote": "I build simple, clear websites.",
+    "quote": "IT-Ausbildung mit Kenntnissen in Python, Datenbanken und Microsoft Access. Analytisch, lösungsorientiert und motiviert, mit besonderem Interesse an IT-Helpdesk, technischem Support, Netzwerkadministration, Softwareentwicklung und Fehleranalyse.",
     "email": "riazoynab18",
     "phone": "+43 664 4001143",
     "address": "Brucknerstrasse 96, 8010 Graz"
@@ -54,40 +53,91 @@
   ],
   "experience": [
     {
-      "role": "Intern Web Developer",
-      "company": "Beispiel GmbH",
-      "start": "2024-03",
-      "end": "2024-08",
-      "description": "Built landing pages with HTML and CSS, and fixed small UI bugs."
+      "role": "Rezeptionsleitung",
+      "company": "Hotel Mariahilf Graz",
+      "start": "2023-07",
+      "end": "2026-03"
     },
     {
-      "role": "Retail Associate",
-      "company": "Shop AG",
-      "start": "2022-01",
-      "end": "2024-02",
-      "description": "Customer service and day-to-day team coordination."
-    }
+      "role": "Rezeptionsleitung",
+      "company": "Hotel Amedia Flughafen Graz",
+      "start": "2022-03",
+      "end": "2023-06"
+    },
+    {
+      "role": "Rezeptionsleitung",
+      "company": "a&o hostel Graz",
+      "start": "2021-06",
+      "end": "2022-02"
+    },
+    {
+      "role": "Verwaltung - Logistik",
+      "company": "Tranlators Without Borders- Cox's bazaar Bangladesh",
+      "start": "2019-02",
+      "end": "2020-12"
+    },
+    {
+      "role": "Projektunterstützung",
+      "company": "Save the children- Cox's bazaar Bangladesh",
+      "start": "2018-06",
+      "end": "2019-01"
+    },
+    {
+      "role": "Englisch Lehrerin",
+      "company": "Phuket Chinensisse School- Phuket Thailand",
+      "start": "2017-06",
+      "end": "2018-03"
+    },
+    {
+      "role": "Assistentin der Geschaftsführung",
+      "company": "Bitopi Group- Dhaka Bangladesh",
+      "start": "2015-05",
+      "end": "2017-02"
+    },
+    {
+      "role": "Sponsorship Communications Officer",
+      "company": "Plan International- Dhaka Bangladesh",
+      "start": "2013-03",
+      "end": "2015-05"
+    }  
   ],
   "education": [
     {
-      "degree": "Web Development Course",
-      "school": "Digitalhilfe Academy",
-      "start": "2025-01",
-      "end": "2025-06",
-      "description": "HTML, CSS, JavaScript, and building a personal CV site."
+      "degree": "Technische Vorqualifiezierung für Digitale Berufe- Coding & More",
+      "school": "Zam Steiermark Graz GmbH",
+      "start": "2026-10",
+      "end": "Laufend"
+    },
+    {
+      "degree": "Teaching English as a Foreign Language",
+      "school": "Fort Hays State University ( Phuket Campus)",
+      "start": "2017-01",
+      "end": "2017-04"
+    },
+    {
+      "degree": "Bachelor in Computer Science",
+      "school": "Universidad del Golfo",
+      "start": "2011-01",
+      "end": "2014-01"
+    },
+    {
+      "degree": "International Diploma in Computer Studies",
+      "school": "British Council- Edexcel",
+      "start": "2010-01",
+      "end": "2011-01"
     }
   ],
-  "skills": ["HTML", "CSS", "JavaScript", "Lorem ipsum"],
-  "softSkills": ["Teamwork", "Communication", "Problem solving", "Lorem ipsum"],
+  "skills": ["HTML", "Python", "CSS", "JavaScript", "SQL", "Microsoft Access", "Microsoft Office", "Linux", "Windows"],
+  "softSkills": ["Teamfähigkeit", "Kommunikation", "Problemlösung", "Anpassungsfähigkeit", "Zeitmanagement", "Kritisches Denken", "Führungskompetenz"],
   "languages": [
-    { "name": "German", "level": "Native" },
-    { "name": "English", "level": "B2" }
+    { "name": "German", "level": "B1" },
+    { "name": "English", "level": "C2" },
+    { "name": "Bengali", "level": "Native" },
+    { "name": "Hindi", "level": "B2" }  
   ],
   "generalInformation": [
-    { "label": "Nationality", "value": "Lorem ipsum" },
-    { "label": "Birthdate", "value": "1995-06-15" },
-    { "label": "Driving license", "value": "Class B" },
-    { "label": "Status", "value": "Lorem ipsum" }
+    { "label": "Geburtstagsdatum", "value": "1991-02-21" },
+    { "label": "Familienstand", "value": "Verheiratet" }
   ],
   "cvDownload": {
     "heading": "Download my CV",

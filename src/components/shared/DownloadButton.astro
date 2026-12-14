@@ -1,17 +1,38 @@
+
 ---
 /**
  * Download button
- *
- * Intentionally not built yet — add the HTML yourself.
- * Props come from cv-raw-data.json → cvDownload (buttonLabel + file).
  */
 import type { DownloadButtonProps as Props } from '../../types/cv';
 
 const { buttonLabel, file } = Astro.props;
+/* Add the site base (/astro-beginner-cv) in front, or the PDF 404s. */
+const pdfHref = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/${file.replace(/^\//, '')}`;
 ---
-<p>add your PDF download button here</p>
-<!-- Add your PDF download button here. Give it id="download-button". -->
+
+<a
+  id="download-button"
+  href={pdfHref}
+  target="_blank"
+  class="download-button"
+>
+  {buttonLabel}
+</a>
 
 <style>
-	/* Add styles */
+  .download-button {
+    display: inline-block;
+    background-color: #6c4ce4;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+
+  .download-button:hover {
+    background-color: #5032bd;
+  }
 </style>
